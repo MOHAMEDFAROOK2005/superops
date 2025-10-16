@@ -136,8 +136,7 @@ self.category_descriptions = {
 **Accuracy Gain:** High  
 **Time:** 1-2 hours
 
-Add simple rules before AI classification:
-
+Add simple rules before AI classification
 ```python
 def pre_classify(description: str) -> str:
     """Apply rule-based pre-filtering"""
